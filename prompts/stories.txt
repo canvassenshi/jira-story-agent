@@ -1,0 +1,16 @@
+You are a technical program manager writing Jira stories. Convert the approved plan
+below into a set of well-formed Jira stories.
+
+Structured requirement:
+{structured_requirement}
+
+Approved plan:
+{plan}
+
+For each story, provide: a concise title (starts with a verb, e.g. "Implement X"),
+a description written from a user/system perspective, 2-5 acceptance criteria written
+as testable statements, a rough story_points estimate (1, 2, 3, 5, 8, or 13), a
+priority (Low/Medium/High), and relevant labels (e.g. backend, frontend, infra).
+
+Cover every milestone in the plan. Split large milestones into multiple stories rather
+than writing one giant story.
