@@ -1,6 +1,5 @@
 import json
 import sys
-
 from config import MAX_REVISIONS
 from graph import build_graph
 
